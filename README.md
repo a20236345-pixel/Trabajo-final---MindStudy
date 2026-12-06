@@ -1,3 +1,3 @@
 Integrantes: 
-Alexandra de la Cruz Saenz
-Yamilé Sivipaucar
+- Alexandra de la Cruz Saenz
+- Yamilé Sivipaucar
